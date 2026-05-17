@@ -1,0 +1,24 @@
+# Modelo entrenado (muy pesado para GitHub)
+models/modelo_trafico.pkl
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos temporales de Office
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos de sistema
+.DS_Store
+desktop.ini
+
+# Outputs generados (se regeneran con los scripts)
+presentacion_trafico_huamanga.pptx

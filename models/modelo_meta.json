@@ -1,0 +1,31 @@
+{
+  "features": [
+    "hora",
+    "dia_semana",
+    "tipo_vehiculo_enc",
+    "tipo_via_enc",
+    "longitud",
+    "es_festivo_n",
+    "es_fin_semana"
+  ],
+  "tipos_vehiculo": [
+    "auto",
+    "bicicleta",
+    "bus",
+    "camion",
+    "combi",
+    "moto",
+    "mototaxi"
+  ],
+  "tipos_via": [
+    "pedestrian",
+    "residential",
+    "tertiary",
+    "trunk"
+  ],
+  "metricas": {
+    "MAE": 10.1842,
+    "RMSE": 29.865,
+    "R2": 0.8858
+  }
+}
